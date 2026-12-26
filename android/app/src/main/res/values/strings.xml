@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Sihirli Meyve Ağacı</string>
+    <string name="title_activity_main">Sihirli Meyve Ağacı</string>
+    <string name="package_name">com.cihan.sihirlimeyveagaci</string>
+    <string name="custom_url_scheme">com.cihan.sihirlimeyveagaci</string>
+</resources>
